@@ -11,6 +11,9 @@
       "connectable": true
     }
   ],
+  "categories": [
+    "messaging_notifications.push_notifications"
+  ],
   "codeowners": [
     "@Snille"
   ],
